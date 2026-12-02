@@ -20,24 +20,21 @@ f) Write the all associated program/codes in Python.
 
 **Mathematical Formulation :** 
 Let:
-* ${x}_{1}$ \= Number of Row Boats.  
-* ${x}_{2}$ \= Number of Canoes.  
-* ${x}_{3}$ \= Number of Kayaks.
+x1 = Number of Row Boats.
+x2 = Number of Canoes.
+x3 = Number of Kayaks.
 
 Maximize:
-$Z=4000{x}_{1}+2000{x}_{2}+5000{x}_{3}$
+ Z = 4000x1 + 2000x2 + 5000x3
 
 Subject to:
-$12{x}_{1}+7{x}_{2}+9{x}_{3}\leq 1260$
-$22{x}_{1}+18{x}_{2}+16{x}_{3}\leq 19008$
-$2{x}_{1}+4{x}_{2}+3{x}_{3}\leq 396$
-${x}_{1},{x}_{2},{x}_{3}\geq 0$
+12x1 + 7x2  + 9x3  <= 1260
+22x1 + 18x2 + 16x3 <= 19008
+2x1  + 4x2  + 3x3  <= 396
+x1,x2,x3 >= 0
 
-We introduce three slack variables ${S}_{1},{S}_{2},{S}_{3}$ to convert the inequalities into following equations: 
-$12{x}_{1}+7{x}_{2}+9{x}_{3}+{S}_{1}=1260$
-$22{x}_{1}+18{x}_{2}+16{x}_{3}+{S}_{2}=19008$
-$2{x}_{1}+4{x}_{2}+3{x}_{3}+{S}_{3}=396$
-Our initial basic variables are ${S}_{1},{S}_{2},{S}_{3}$.
+We introduce three slack variables S1,S2,S3 to convert the inequalities into following equations.
+Our initial basic variables are S1,S2,S3.
 
 **Program :** 
 ```
